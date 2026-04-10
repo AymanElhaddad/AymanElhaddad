@@ -107,7 +107,7 @@
 ---
 
 ### 🚀 Currently Working On
-- 🌐 [Data Qualification](https://dataqualification.com/) — A bilingual business intelligence & automation services platform
+
 - 📊 Power BI Semantic Models with Real-Time APIs
 - 🧪 Vue 3 + Jest end-to-end automation testing
 - 🌍 Full bilingual web dashboard (English & Arabic)

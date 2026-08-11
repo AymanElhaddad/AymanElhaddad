@@ -98,7 +98,6 @@
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=AymanElhaddad&show_icons=true&theme=radical" alt="Ayman's GitHub Stats" />
-  <br><br>
   <img src="https://streak-stats.demolab.com/?user=AymanElhaddad&theme=radical" alt="Ayman's GitHub Streak" />
 </p>
 

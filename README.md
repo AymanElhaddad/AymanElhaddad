@@ -93,15 +93,13 @@
     <img src="https://img.shields.io/badge/Email-aymanelhaddad@yahoo.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
 </p>
-
----
-
+------
 ### 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=AymanElhaddad&show_icons=true&theme=radical" alt="Ayman's GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AymanElhaddad&theme=radical" alt="GitHub Streak" />
-
+  <br><br>
+  <img src="https://streak-stats.demolab.com/?user=AymanElhaddad&theme=radical" alt="Ayman's GitHub Streak" />
 </p>
 
 ---

@@ -98,12 +98,18 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AymanElhaddad&show_icons=true&theme=radical" alt="Ayman's GitHub Stats" />
-  <br><br>
-  <img src="https://streak-stats.demolab.com/?user=AymanElhaddad&theme=radical" alt="Ayman's GitHub Streak" />
-    
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=AymanElhaddad&show_icons=true&theme=radical"
+    alt="Ayman's GitHub Stats"
+  />
 </p>
 
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com/?user=AymanElhaddad&theme=radical"
+    alt="Ayman's GitHub Streak"
+  />
+</p>
 ---
 
 ### 🚀 Currently Working On
